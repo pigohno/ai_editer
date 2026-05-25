@@ -1,0 +1,226 @@
+{
+  "addresses": {
+    "수춘-금": {
+      "label": "수춘-금",
+      "address": 2825046842680,
+      "value_type": "int32"
+    },
+    "시상-군량": {
+      "label": "시상-군량",
+      "address": 2130519720412,
+      "value_type": "int32"
+    },
+    "수춘-금2": {
+      "label": "수춘-금2",
+      "address": 2127752045008,
+      "value_type": "int32"
+    },
+    "평원-군량": {
+      "label": "평원-군량",
+      "address": 2176513029724,
+      "value_type": "int32"
+    },
+    "진류-병사": {
+      "label": "진류-병사",
+      "address": 2130519715840,
+      "value_type": "int32"
+    },
+    "진류-금": {
+      "label": "진류-금",
+      "address": 2131544551416,
+      "value_type": "int32"
+    },
+    "오-금": {
+      "label": "오-금",
+      "address": 2176513036408,
+      "value_type": "int32"
+    },
+    "오-군량": {
+      "label": "오-군량",
+      "address": 2130519719708,
+      "value_type": "int32"
+    },
+    "여강-군량": {
+      "label": "여강-군량",
+      "address": 2130519715132,
+      "value_type": "int32"
+    },
+    "업-금": {
+      "label": "업-금",
+      "address": 2130519712664,
+      "value_type": "int32"
+    },
+    "수춘-군량": {
+      "label": "수춘-군량",
+      "address": 2130519714780,
+      "value_type": "int32"
+    },
+    "소패-병사": {
+      "label": "소패-병사",
+      "address": 2130519714080,
+      "value_type": "int32"
+    },
+    "소패-금": {
+      "label": "소패-금",
+      "address": 2130519714072,
+      "value_type": "int32"
+    },
+    "소패-군량": {
+      "label": "소패-군량",
+      "address": 2130519714076,
+      "value_type": "int32"
+    },
+    "북평-군량": {
+      "label": "북평-군량",
+      "address": 2130529143880,
+      "value_type": "int32"
+    },
+    "복양-군량": {
+      "label": "복양-군량",
+      "address": 2130519715484,
+      "value_type": "int32"
+    },
+    "건업-병사": {
+      "label": "건업-병사",
+      "address": 2130519719360,
+      "value_type": "int32"
+    },
+    "건업-금": {
+      "label": "건업-금",
+      "address": 2130519719352,
+      "value_type": "int32"
+    },
+    "건업-군량": {
+      "label": "건업-군량",
+      "address": 2825046847260,
+      "value_type": "int32"
+    },
+    "업-군량": {
+      "label": "업-군량",
+      "address": 2825046840572,
+      "value_type": "int32"
+    },
+    "여강-병력": {
+      "label": "여강-병력",
+      "address": 2130519715136,
+      "value_type": "int32"
+    },
+    "시상-병력": {
+      "label": "시상-병력",
+      "address": 2176513037120,
+      "value_type": "int32"
+    },
+    "회계-군량": {
+      "label": "회계-군량",
+      "address": 2127246979548,
+      "value_type": "int32"
+    },
+    "진류-금2": {
+      "label": "진류-금2",
+      "address": 2127246975320,
+      "value_type": "int32"
+    },
+    "강하-병력": {
+      "label": "강하-병력",
+      "address": 2733165213888,
+      "value_type": "int32"
+    },
+    "강하-군량": {
+      "label": "강하-군량",
+      "address": 2127246981308,
+      "value_type": "int32"
+    },
+    "진류-병력": {
+      "label": "진류-병력",
+      "address": 2733165207904,
+      "value_type": "int32"
+    },
+    "여남-군량": {
+      "label": "여남-군량",
+      "address": 2825046844444,
+      "value_type": "int32"
+    },
+    "건안-병력": {
+      "label": "건안-병력",
+      "address": 2825046848672,
+      "value_type": "int32"
+    },
+    "건안-군량": {
+      "label": "건안-군량",
+      "address": 2825046848668,
+      "value_type": "int32"
+    },
+    "허창-병력": {
+      "label": "허창-병력",
+      "address": 2825046844096,
+      "value_type": "int32"
+    },
+    "허창-군량": {
+      "label": "허창-군량",
+      "address": 2825046844092,
+      "value_type": "int32"
+    },
+    "남해-병사": {
+      "label": "남해-병사",
+      "address": 2825046849024,
+      "value_type": "int32"
+    },
+    "남헤-군량": {
+      "label": "남헤-군량",
+      "address": 2825046849020,
+      "value_type": "int32"
+    },
+    "양양-군량": {
+      "label": "양양-군량",
+      "address": 2825046850428,
+      "value_type": "int32"
+    },
+    "동관-병력": {
+      "label": "동관-병력",
+      "address": 2825046889784,
+      "value_type": "int32"
+    },
+    "양양-병력": {
+      "label": "양양-병력",
+      "address": 2825046850432,
+      "value_type": "int32"
+    },
+    "교지-군량": {
+      "label": "교지-군량",
+      "address": 2825046849372,
+      "value_type": "int32"
+    },
+    "완-병력": {
+      "label": "완-병력",
+      "address": 2825046845152,
+      "value_type": "int32"
+    },
+    "완-군량": {
+      "label": "완-군량",
+      "address": 2825046845148,
+      "value_type": "int32"
+    },
+    "장안-군량": {
+      "label": "장안-군량",
+      "address": 2825046845500,
+      "value_type": "int32"
+    },
+    "신야-병사": {
+      "label": "신야-병사",
+      "address": 2825046850080,
+      "value_type": "int32"
+    },
+    "낙양-금": {
+      "label": "낙양-금",
+      "address": 2825046844792,
+      "value_type": "int32"
+    }
+  },
+  "auto_fill_config": {
+    "enabled": false,
+    "address_label": "금(군주성)",
+    "target_value": 9999999,
+    "threshold": 500000,
+    "interval_sec": 5
+  }
+}
