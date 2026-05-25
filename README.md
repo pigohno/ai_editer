@@ -17,32 +17,35 @@
 
 ## 📥 1단계 — Python 설치
 
-### 1-1. Python 다운로드
+### 방법 A — 명령어 한 줄로 설치 (추천) ✅
 
-👉 [https://www.python.org/downloads/](https://www.python.org/downloads/) 접속 후 **"Download Python 3.x.x"** 클릭
-
-### 1-2. 설치 시 반드시 체크할 옵션
-
-설치 화면 맨 아래에 있는 **`Add Python to PATH`** 를 반드시 체크하고 설치하세요.
+`Win + R` → `cmd` 입력 → 확인 후 아래 명령어를 붙여넣기하세요.
 
 ```
-[ ✅ ] Add Python 3.x to PATH   ← 이거 꼭 체크!
+winget install Python.Python.3.11
 ```
 
-> 이 옵션을 체크하지 않으면 이후 명령어가 작동하지 않습니다.
+> `winget`은 Windows 10/11에 기본 내장된 패키지 관리자입니다. 별도 설치 없이 바로 사용 가능합니다.  
+> 설치 중 "동의하십니까?" 같은 질문이 나오면 `Y` 입력 후 Enter.
 
-### 1-3. 설치 확인
-
-설치가 끝난 후 `Win + R` → `cmd` 입력 → 확인
+설치 후 **cmd를 재시작**하고 아래로 확인하세요.
 
 ```
 python --version
 ```
 
-아래처럼 버전이 출력되면 성공입니다.
+`Python 3.11.x` 처럼 출력되면 성공입니다.
+
+---
+
+### 방법 B — 홈페이지에서 직접 설치
+
+👉 [https://www.python.org/downloads/](https://www.python.org/downloads/) 에서 다운로드
+
+설치 화면 맨 아래 **`Add Python to PATH`** 를 반드시 체크하세요.
 
 ```
-Python 3.11.x
+[ ✅ ] Add Python 3.x to PATH   ← 이거 꼭 체크!
 ```
 
 ---
