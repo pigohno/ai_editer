@@ -191,5 +191,5 @@ pause
 
 ## 📺 영상 가이드
 
-> 사용 영상은 역배 유튜브 채널(https://youtu.be/kSMlsfK6SRw)에서 확인하세요!
+> 사용 영상은 역배 유튜브 채널(https://youtu.be/kSMlsfK6SRw) 에서 확인하세요!
 
